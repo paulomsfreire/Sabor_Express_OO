@@ -37,7 +37,7 @@ def main():
 
     restaurante_beta.receber_avaliacao('Paulo',10)
     restaurante_beta.receber_avaliacao('Márcio',8) 
-    restaurante_beta.receber_avaliacao('Márcio',12) 
+    restaurante_beta.receber_avaliacao('Marco',12) 
 
     restaurantes = []
     #restaurantes.append(restaurante_praca)
